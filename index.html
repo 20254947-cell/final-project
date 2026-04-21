@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GameZone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: #020617;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: url('https://via.placeholder.com/1200x500') no-repeat center/cover;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+    }
+
+    .hero button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #38bdf8;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .games {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .game-card {
+      display: inline-block;
+      width: 250px;
+      margin: 15px;
+      background: #1e293b;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .game-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GameZone</h1>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="games.html" class="active">Games</a>
+    <a href="reviews.html" class="active">Reviews</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Enter the Next Generation of Gaming</h2>
+  <p>Play. Compete. Conquer.</p>
+  <button>Play Now</button>
+</section>
+
+<section class="games">
+  <h2>Featured Games</h2>
+
+  <div class="game-card">
+    <img src="img/Call Of Duty Black Ops.jfif">
+    <h3>Call Of Duty:Black Ops</h3>
+    <p>a premier first-person shooter military video game</p>
+  </div>
+
+  <div class="game-card">
+    <img src="img/The Isle.jfif">
+    <h3>The Isle</h3>
+    <p>an open-world, multiplayer survival game, 
+    currently in Early Access, where players take on the role of dinosaurs or other prehistoric creatures.</p>
+  </div>
+
+  <div class="game-card">
+    <img src="img/Valorant.jfif">
+    <h3>Valorant</h3>
+    <p>a free-to-play, 5v5 character-based tactical first-person shooter (FPS) developed by Riot Games.</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 GameZone. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

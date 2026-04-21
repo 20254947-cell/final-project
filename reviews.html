@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone Reviews</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:linear-gradient(to right,#0f172a,#1e3a8a);
+      color:white;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 50px;
+      background:rgba(0,0,0,0.3);
+    }
+
+    nav h1{
+      color:#38bdf8;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:40px auto;
+      padding:20px;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    .reviews{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.08);
+      border-radius:15px;
+      padding:20px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.3);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    .stars{
+      color:gold;
+      margin-bottom:10px;
+    }
+
+    .score{
+      font-size:22px;
+      font-weight:bold;
+      color:#22c55e;
+      margin-top:15px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:rgba(0,0,0,0.35);
+      margin-top:40px;
+      font-size:20px;
+      font-weight:bold;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <h1>GameZone</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="title">
+    <h2>Top Game Reviews</h2>
+    <p>Ratings and short reviews for your featured games</p>
+  </div>
+
+  <div class="reviews">
+
+    <div class="card">
+      <h3>Call Of Duty Black Ops</h3>
+      <div class="stars">★★★★★</div>
+      <p>A legendary shooter with exciting missions and strong multiplayer action.</p>
+      <div class="score">9.4/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Call Of Duty</h3>
+      <div class="stars">★★★★★</div>
+      <p>Fast-paced combat and realistic gameplay make it highly enjoyable.</p>
+      <div class="score">9.3/10</div>
+    </div>
+
+    <div class="card">
+      <h3>PUBG Mobile</h3>
+      <div class="stars">★★★★☆</div>
+      <p>A survival battle royale game that remains competitive and thrilling.</p>
+      <div class="score">8.8/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Valorant</h3>
+      <div class="stars">★★★★★</div>
+      <p>Tactical shooting mixed with hero abilities creates a unique experience.</p>
+      <div class="score">9.2/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Among Us</h3>
+      <div class="stars">★★★★☆</div>
+      <p>Simple but fun social game that becomes better with friends.</p>
+      <div class="score">8.4/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Minecraft</h3>
+      <div class="stars">★★★★★</div>
+      <p>Creative sandbox gameplay with endless possibilities for players.</p>
+      <div class="score">9.6/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Roblox</h3>
+      <div class="stars">★★★★☆</div>
+      <p>A creative platform full of player-made worlds and experiences.</p>
+      <div class="score">8.7/10</div>
+    </div>
+
+    <div class="card">
+      <h3>The Isle</h3>
+      <div class="stars">★★★★☆</div>
+      <p>A realistic dinosaur survival game with immersive gameplay.</p>
+      <div class="score">8.5/10</div>
+    </div>
+
+    <div class="card">
+      <h3>The Spike</h3>
+      <div class="stars">★★★★☆</div>
+      <p>A fun volleyball game with simple controls and addictive matches.</p>
+      <div class="score">8.3/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Elden Ring</h3>
+      <div class="stars">★★★★★</div>
+      <p>Massive world design and deep combat make it unforgettable.</p>
+      <div class="score">9.8/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Arknights</h3>
+      <div class="stars">★★★★★</div>
+      <p>A strategic tower defense game with excellent art and music.</p>
+      <div class="score">9.0/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Blue Archive</h3>
+      <div class="stars">★★★★☆</div>
+      <p>Charming characters and enjoyable tactical gameplay.</p>
+      <div class="score">8.9/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Genshin Impact</h3>
+      <div class="stars">★★★★★</div>
+      <p>Beautiful open world with strong exploration and story.</p>
+      <div class="score">9.4/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Honkai Star Rail</h3>
+      <div class="stars">★★★★★</div>
+      <p>Turn-based gameplay with impressive visuals and storytelling.</p>
+      <div class="score">9.1/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Zenless Zone Zero</h3>
+      <div class="stars">★★★★☆</div>
+      <p>Stylish combat and futuristic design make it stand out.</p>
+      <div class="score">8.8/10</div>
+    </div>
+
+    <div class="card">
+      <h3>Wuthering Waves</h3>
+      <div class="stars">★★★★★</div>
+      <p>Excellent combat system with smooth movement and visuals.</p>
+      <div class="score">9.2/10</div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  © 2026 GameZone. All rights reserved.
+</footer>
+
+</body>
+</html>
